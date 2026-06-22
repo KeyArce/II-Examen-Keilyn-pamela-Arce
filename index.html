@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formulario de Pre-Matricula IPEC Santo Domingo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+<h1>Formulario de Pre-Matricula</h1>
+<h2>Centro Educativo de IPEC Santo Domingo</h2>
+
+<form id="formulario">
+
+<!-- ================= ESTUDIANTE ================= -->
+<section>
+<h2>Datos del Estudiante</h2>
+
+<input type="text" placeholder="Nombre completo" required>
+<input type="number" placeholder="Edad" required>
+
+<select required>
+    <option disabled selected>Nacionalidad</option>
+    <option>Costarricense</option>
+    <option>Nicaragüense</option>
+    <option>Panameño</option>
+    <option>Colombiano</option>
+    <option>Argentino</option>
+</select>
+
+<select required>
+    <option disabled selected>Género</option>
+    <option>Masculino</option>
+    <option>Femenino</option>
+    <option>No binario</option>
+</select>
+
+<input type="date" required>
+<input type="text" placeholder="Dirección exacta" required>
+<input type="tel" placeholder="Teléfono" required>
+<input type="email" placeholder="Correo electrónico" required>
+</section>
+
+<!-- ================= ENCARGADOS ================= -->
+<section>
+<h2>Encargado Legal</h2>
+
+<div id="encargados">
+
+<!-- Encargado inicial -->
+<div class="encargado">
+
+<input type="text" placeholder="Nombre completo">
+<input type="number" placeholder="Edad">
+
+<select>
+    <option>Nacionalidad</option>
+    <option>Costarricense</option>
+    <option>Nicaragüense</option>
+    <option>Panameño</option>
+    <option>Colombiano</option>
+    <option>Argentino</option>
+</select>
+
+<input type="tel" placeholder="Teléfono">
+
+<select>
+    <option>Escolaridad</option>
+    <option>Colegio incompleto</option>
+    <option>Bachillerato en Educación Media</option>
+    <option>Técnico en Educación Media</option>
+    <option>Bachillerato en Universidad</option>
+    <option>Licenciatura</option>
+</select>
+
+<input type="email" placeholder="Correo electrónico">
+
+</div>
+</div>
+
+<button type="button" onclick="agregarEncargado()">
+Agregar más encargados
+</button>
+</section>
+
+<!-- ================= FORMACIÓN ACADÉMICA ================= -->
+<section>
+<h2>Formación Académica</h2>
+
+<input type="text" placeholder="Centro educativo de procedencia">
+
+<select id="repetido" onchange="mostrarDetalle()">
+    <option value="No">¿Ha repetido algún grado? No</option>
+    <option value="Si">Sí</option>
+</select>
+
+<input type="text" id="detalle" class="oculto" placeholder="Indique cuál grado">
+</section>
+
+<!-- ================= MODALIDAD ================= -->
+<section>
+<h2>Modalidad a Matricular</h2>
+
+<label>Plan de Estudio</label>
+<select>
+    <option>I nivel (Primaria)</option>
+    <option>II nivel (Séptimo - Noveno)</option>
+    <option>III nivel (Décimo - Undécimo)</option>
+</select>
+
+<label>Especialidad Técnica</label>
+<select>
+    <option>Desarrollo Web</option>
+    <option>Salud Ocupacional</option>
+    <option>Secretariado Ejecutivo</option>
+    <option>Administración, Logística y Distribución</option>
+    <option>Contabilidad y Finanzas</option>
+    <option>Ejecutivo Comercial</option>
+</select>
+
+<label>Cursos Libres</label>
+<select>
+    <option>Taller de música</option>
+    <option>Corte y confección</option>
+    <option>Computación</option>
+    <option>Preparación de bebidas</option>
+    <option>Montajes eléctricos</option>
+    <option>Elaboración de confites</option>
+    <option>Taller de pintura</option>
+    <option>Alta costura</option>
+    <option>Inglés conversacional</option>
+    <option>Confección de accesorios</option>
+</select>
+</section>
+
+<!-- ================= EXTRAS ================= -->
+<section>
+<h2>Extras</h2>
+
+<input type="file">
+
+<label>Nivel de urgencia</label>
+<select>
+    <option>1</option>
+    <option>2</option>
+    <option>3</option>
+    <option>4</option>
+    <option>5</option>
+</select>
+
+<textarea placeholder="Detalle de la solicitud"></textarea>
+</section>
+
+<!-- BOTONES -->
+<div class="botones">
+<button type="submit">Enviar formulario</button>
+<button type="reset">Limpiar formulario</button>
+</div>
+
+</form>
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
